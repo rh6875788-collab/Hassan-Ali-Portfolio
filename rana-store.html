@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#101110" />
+    <link rel="icon" href="./assets/favicon.svg" />
+    <link rel="stylesheet" href="./assets/fonts.css" />
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./app.js" defer></script>
+    <title>Full-Stack E-commerce Store &amp; Admin Dashboard | Hassan Ali</title>
+    <meta name="description" content="Explore Rana Premium Collection, a personal full-stack e-commerce project with product browsing, cart and orders, admin authentication and store management." />
+    <link rel="canonical" href="https://about-hassan-ali.netlify.app/rana-store.html" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta property="og:title" content="Full-Stack E-commerce Store &amp; Admin Dashboard | Hassan Ali" />
+    <meta property="og:description" content="Explore Rana Premium Collection, a personal full-stack e-commerce project with product browsing, cart and orders, admin authentication and store management." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://about-hassan-ali.netlify.app/rana-store.html" />
+    <meta property="og:site_name" content="Hassan Ali | Web Development" />
+    <meta property="og:image" content="https://about-hassan-ali.netlify.app/assets/rana-showcase.webp" />
+    <meta property="og:image:alt" content="Rana Premium Collection Store" />
+    <meta property="og:locale" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Full-Stack E-commerce Store &amp; Admin Dashboard | Hassan Ali" />
+    <meta name="twitter:description" content="Explore Rana Premium Collection, a personal full-stack e-commerce project with product browsing, cart and orders, admin authentication and store management." />
+    <meta name="twitter:image" content="https://about-hassan-ali.netlify.app/assets/rana-showcase.webp" />
+    <meta name="twitter:image:alt" content="Rana Premium Collection Store" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://about-hassan-ali.netlify.app/#person",
+      "name": "Hassan Ali",
+      "url": "https://about-hassan-ali.netlify.app/",
+      "jobTitle": "Freelance Full-Stack Developer",
+      "image": "https://about-hassan-ali.netlify.app/assets/portrait.webp",
+      "sameAs": [
+        "https://github.com/rh6875788-collab",
+        "https://www.linkedin.com/in/hassan-ali-161b85449/"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Gujranwala",
+        "addressCountry": "PK"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://about-hassan-ali.netlify.app/#website",
+      "url": "https://about-hassan-ali.netlify.app/",
+      "name": "Hassan Ali | Web Development Portfolio",
+      "publisher": {
+        "@id": "https://about-hassan-ali.netlify.app/#person"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://about-hassan-ali.netlify.app/rana-store.html#webpage",
+      "url": "https://about-hassan-ali.netlify.app/rana-store.html",
+      "name": "Full-Stack E-commerce Store & Admin Dashboard | Hassan Ali",
+      "description": "Explore Rana Premium Collection, a personal full-stack e-commerce project with product browsing, cart and orders, admin authentication and store management.",
+      "isPartOf": {
+        "@id": "https://about-hassan-ali.netlify.app/#website"
+      },
+      "about": {
+        "@id": "https://about-hassan-ali.netlify.app/#person"
+      },
+      "inLanguage": "en",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://about-hassan-ali.netlify.app/assets/rana-showcase.webp"
+      },
+      "breadcrumb": {
+        "@id": "https://about-hassan-ali.netlify.app/rana-store.html#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://about-hassan-ali.netlify.app/rana-store.html#project"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://about-hassan-ali.netlify.app/rana-store.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://about-hassan-ali.netlify.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Projects",
+          "item": "https://about-hassan-ali.netlify.app/projects.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Rana Premium Collection Store",
+          "item": "https://about-hassan-ali.netlify.app/rana-store.html"
+        }
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://about-hassan-ali.netlify.app/rana-store.html#project",
+      "name": "Rana Premium Collection Store",
+      "url": "https://about-hassan-ali.netlify.app/rana-store.html",
+      "description": "Explore Rana Premium Collection, a personal full-stack e-commerce project with product browsing, cart and orders, admin authentication and store management.",
+      "creator": {
+        "@id": "https://about-hassan-ali.netlify.app/#person"
+      },
+      "image": "https://about-hassan-ali.netlify.app/assets/rana-showcase.webp"
+    }
+  ]
+}
+</script>
+  </head>
+  <body id="top" class="page-rana-store">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="./index.html" aria-label="Hassan Ali — home"
+          ><span class="brand-symbol" aria-hidden="true">HA</span
+          ><span
+            >Hassan Ali<span class="brand-sub">DESIGN + DEVELOPMENT</span></span
+          ></a
+        >
+        <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+          <a href="./projects.html">Work</a
+          ><a href="./services.html">Expertise</a
+          ><a href="./about.html">About</a><a href="./contact.html">Contact</a>
+        </nav>
+        <div class="header-actions">
+          <a class="button small primary" href="./contact.html"
+            ><span>Let's talk</span
+            ><svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              aria-hidden="true"
+            >
+              <path d="M5 19 19 5M5 5h14v14" /></svg></a
+          ><button
+            class="menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="main-nav"
+          >
+            <span>Menu</span><span class="menu-lines" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main id="main">
+      <section class="wrap case-intro">
+        <a class="text-link back-link" href="./projects.html">← All projects</a>
+        <div class="eyebrow">
+          <span class="section-number">01</span
+          ><span>FULL-STACK E-COMMERCE</span>
+        </div>
+        <h1>Rana Premium<br />Collection Store<em>.</em></h1>
+        <div class="case-intro-bottom">
+          <p>
+            A premium shopping experience with a connected backend — from
+            finding the right look to managing products, orders, and the store
+            dashboard.
+          </p>
+          <a
+            class="button primary"
+            href="https://rana-premium-collection-store-front.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><span>Explore live website</span
+            ><svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              aria-hidden="true"
+            >
+              <path d="M5 19 19 5M5 5h14v14" /></svg
+          ></a>
+        </div>
+        <dl class="case-facts">
+          <div>
+            <dt>MY ROLE</dt>
+            <dd>Design & development</dd>
+          </div>
+          <div>
+            <dt>PROJECT</dt>
+            <dd>Personal full-stack project</dd>
+          </div>
+          <div>
+            <dt>FOCUS</dt>
+            <dd>Storefront to administration</dd>
+          </div>
+          <div>
+            <dt>EXPERIENCE</dt>
+            <dd>Desktop + mobile</dd>
+          </div>
+        </dl>
+      </section>
+      <figure class="wrap case-cover">
+        <img
+          src="./assets/rana-showcase.webp"
+          alt="Rana Premium Collection Store project showcase with desktop and mobile views"
+          loading="eager"
+          width="1619"
+          height="971"
+        />
+        <figcaption>
+          Project presentation · Explore the live website for the current
+          experience.
+        </figcaption>
+      </figure>
+      <section class="wrap section case-story">
+        <div>
+          <div class="eyebrow">
+            <span class="section-number">01</span><span>PROBLEM + MY SOLUTION</span>
+          </div>
+          <h2>A storefront<br /><em>with admin tools.</em></h2>
+        </div>
+        <p>
+          <strong>Problem:</strong> The original brief was not supplied, so the
+          business problem needs confirmation. The delivered scope connects a
+          customer-facing clothing storefront with product and order
+          administration. <strong>My solution:</strong> Built a JavaScript
+          frontend backed by Node.js, Express, MongoDB, and JWT-protected
+          admin routes.
+        </p>
+        <a class="button secondary section-cta" href="./contact.html"
+          ><span>Build a connected store</span
+          ><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14" /></svg>
+        </a>
+      </section>
+      <section class="wrap section case-features">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow">
+              <span class="section-number">02</span
+              ><span>FEATURES BUILT</span>
+            </div>
+            <h2>Designed in detail.<br /><em>Connected in practice.</em></h2>
+          </div>
+        </div>
+        <div class="feature-grid">
+          <article class="reveal">
+            <span class="eyebrow">01</span>
+            <h3>Product discovery</h3>
+            <p>
+              Browse coordinated clothing, watches, and shoes with category
+              filters and product details.
+            </p>
+          </article>
+          <article class="reveal">
+            <span class="eyebrow">02</span>
+            <h3>Cart & order flow</h3>
+            <p>
+              Manage quantities and cart totals, then create orders through the
+              backend.
+            </p>
+          </article>
+          <article class="reveal">
+            <span class="eyebrow">03</span>
+            <h3>Admin authentication</h3>
+            <p>
+              JWT-based login and role-protected routes for store
+              administration.
+            </p>
+          </article>
+          <article class="reveal">
+            <span class="eyebrow">04</span>
+            <h3>Product management</h3>
+            <p>Add, edit, and remove products through the admin interface.</p>
+          </article>
+          <article class="reveal">
+            <span class="eyebrow">05</span>
+            <h3>Order administration</h3>
+            <p>
+              Review order history and update order status as orders progress.
+            </p>
+          </article>
+          <article class="reveal">
+            <span class="eyebrow">06</span>
+            <h3>Store insights</h3>
+            <p>
+              Revenue views and charts that connect operational data to the
+              dashboard.
+            </p>
+          </article>
+        </div>
+        <a class="button secondary section-cta" href="./contact.html"
+          ><span>Discuss these store features</span
+          ><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14" /></svg>
+        </a>
+      </section>
+      <section class="wrap section">
+        <div class="section-heading">
+          <div class="eyebrow">
+            <span class="section-number">03</span
+            ><span>TECH STACK + RESULT</span>
+          </div>
+        </div>
+        <ul class="stack-badges">
+          <li><strong>Frontend</strong> HTML · CSS · JavaScript</li>
+          <li><strong>Backend</strong> Node.js · Express</li>
+          <li><strong>Database</strong> MongoDB</li>
+          <li><strong>Hosting</strong> Frontend: Vercel</li>
+          <li><strong>Auth</strong> JWT · role-protected admin routes</li>
+        </ul>
+        <p class="project-result case-result">
+          <strong>Result:</strong> A live store with product browsing, cart and
+          order flows, and product/order administration. No verified load-speed,
+          sales, or order-volume metrics were supplied.
+        </p>
+        <div class="project-buttons case-links">
+          <a class="button primary" href="https://rana-premium-collection-store-front.vercel.app/" target="_blank" rel="noopener noreferrer">
+            <span>Visit the live store</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <path d="M5 19 19 5M5 5h14v14" />
+            </svg>
+          </a>
+          <a class="button secondary" href="./contact.html?service=2">Discuss a similar project</a>
+        </div>
+      </section>
+      <section class="wrap next-project">
+        <span class="eyebrow">NEXT PROJECT</span
+        ><a href="./refreshing-coffee.html"
+          ><h2>Refreshing Coffee</h2>
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.6"
+            aria-hidden="true"
+          >
+            <path d="M5 19 19 5M5 5h14v14" /></svg
+        ></a>
+      </section>
+      <section class="cta-section wrap reveal">
+        <div class="cta-inner">
+          <div>
+            <div class="eyebrow">
+              <span class="status-dot"></span>YOUR NEXT CHAPTER STARTS HERE
+            </div>
+            <h2>Have a vision?<br />Let’s give it <em>dimension.</em></h2>
+            <p>
+              From product pages to admin tools, let’s scope the right build.
+            </p>
+          </div>
+          <a class="cta-orb" href="./contact.html"
+            ><span>START A<br />PROJECT</span
+            ><svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              aria-hidden="true"
+            >
+              <path d="M5 19 19 5M5 5h14v14" /></svg
+          ></a>
+        </div>
+      </section>
+    </main>
+    <footer class="footer wrap">
+      <div class="footer-main">
+        <a class="brand" href="./index.html" aria-label="Hassan Ali — home"
+          ><span class="brand-symbol" aria-hidden="true">HA</span
+          ><span
+            >Hassan Ali<span class="brand-sub">DESIGN + DEVELOPMENT</span></span
+          ></a
+        >
+        <p>Independent developer.<br />Thoughtful digital experiences.</p>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="./projects.html">Work</a><a href="./services.html">Services</a>
+          <a href="./about.html">About</a><a href="./contact.html">Contact</a>
+        </nav>
+        <div class="footer-links">
+          <a href="mailto:rh6875788@gmail.com"
+            >Email
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              aria-hidden="true"
+            >
+              <path d="M5 19 19 5M5 5h14v14" /></svg></a
+          ><a
+            href="https://wa.me/923291812457?text=Hi%20Hassan%2C%20I%27d%20like%20to%20discuss%20a%20website%20project."
+            target="_blank"
+            rel="noopener noreferrer"
+            >WhatsApp
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              aria-hidden="true"
+            >
+              <path d="M5 19 19 5M5 5h14v14" /></svg></a
+          ><a
+            href="https://github.com/rh6875788-collab"
+            target="_blank"
+            rel="noopener noreferrer"
+            >GitHub
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              aria-hidden="true"
+            >
+              <path d="M5 19 19 5M5 5h14v14" /></svg
+          ></a>
+          <a href="https://www.linkedin.com/in/hassan-ali-161b85449/" target="_blank" rel="noopener noreferrer" aria-label="Hassan Ali on LinkedIn">LinkedIn ↗</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Hassan Ali</span
+        ><span>Based in Pakistan · Working worldwide</span
+        ><a href="#top">Back to top ↑</a>
+      </div>
+    </footer>
+    <div class="toast" role="status" aria-live="polite" id="toast"></div>
+  </body>
+</html>

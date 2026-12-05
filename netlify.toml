@@ -1,0 +1,7 @@
+# Static portfolio: no npm installation or build is required.
+[build]
+  publish = "."
+
+# Preserve the .html URLs used in navigation and the sitemap.
+[build.processing.html]
+  pretty_urls = false

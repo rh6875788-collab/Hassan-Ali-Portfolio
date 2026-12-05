@@ -1,0 +1,11 @@
+# Never commit private credentials or local development files.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.netlify/
+node_modules/
+.DS_Store
+Thumbs.db
+.vscode/
