@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1619" height="971" viewBox="0 0 1619 971" role="img" aria-label="Glowing Beauty by RH illustrated project cover">
+    <defs><radialGradient id="glow" cx="75%" cy="35%" r="80%"><stop stop-color="#f2c5ca" stop-opacity=".23"/><stop offset="1" stop-color="#261821" stop-opacity="0"/></radialGradient><pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0H0V64" stroke="#f2c5ca" stroke-opacity=".065" fill="none"/></pattern></defs>
+    <rect width="1619" height="971" fill="#261821"/><rect width="1619" height="971" fill="url(#glow)"/><rect width="1619" height="971" fill="url(#grid)"/>
+    <rect x="48" y="48" width="1523" height="875" rx="14" fill="none" stroke="#f2c5ca" stroke-opacity=".45" stroke-width="2"/>
+    <circle cx="1260" cy="472" r="240" fill="none" stroke="#f2c5ca" stroke-opacity=".25" stroke-width="2"/><circle cx="1260" cy="472" r="205" fill="none" stroke="#f2c5ca" stroke-opacity=".55" stroke-width="2"/><circle cx="1260" cy="472" r="175" fill="#261821" stroke="#f2c5ca" stroke-width="3"/>
+    <text x="1260" y="507" text-anchor="middle" fill="#f2c5ca" font-family="Georgia,serif" font-size="110" letter-spacing="-5">GB</text>
+    <path d="M120 188H1499 M120 776H1499" stroke="#f2c5ca" stroke-opacity=".35" stroke-width="2"/>
+    <text x="120" y="145" fill="#c59aab" font-family="Arial,sans-serif" font-size="23" letter-spacing="5">HASSAN ALI / SELECTED WORK</text><text x="1499" y="145" text-anchor="end" fill="#f2c5ca" font-family="Arial,sans-serif" font-size="25">05</text>
+    <text x="120" y="350" fill="#c59aab" font-family="Arial,sans-serif" font-size="25" letter-spacing="4">BEAUTY / BRAND WEBSITE</text>
+    <text x="120" y="485" fill="#fff5ed" font-family="Georgia,serif" font-size="100">Glowing Beauty</text><text x="120" y="605" fill="#f2c5ca" font-family="Georgia,serif" font-size="92" font-style="italic">by RH.</text>
+    <text x="120" y="847" fill="#c59aab" font-family="Arial,sans-serif" font-size="23" letter-spacing="2">ILLUSTRATED PROJECT COVER</text><text x="1499" y="847" text-anchor="end" fill="#f2c5ca" font-family="Arial,sans-serif" font-size="23">PORTFOLIO / 05</text></svg>
