@@ -1,0 +1,8 @@
+{
+  "framework": null,
+  "buildCommand": "node vercel-build.cjs",
+  "outputDirectory": "dist",
+  "installCommand": "",
+  "cleanUrls": false,
+  "trailingSlash": false
+}
