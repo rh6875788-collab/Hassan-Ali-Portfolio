@@ -1,4 +1,5 @@
 # Static portfolio: no npm installation or build is required.
+# Deployment refresh: all 36 original assets and the 3D scripts were verified against the supplied portfolio archive on 2026-12-06.
 [build]
   publish = "."
 
