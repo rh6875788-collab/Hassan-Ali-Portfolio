@@ -4,5 +4,18 @@
   "outputDirectory": "dist",
   "installCommand": "",
   "cleanUrls": false,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "hassanaliportfolio-black.vercel.app"
+        }
+      ],
+      "destination": "https://hassan-web-development.vercel.app/:path*",
+      "permanent": true
+    }
+  ]
 }
