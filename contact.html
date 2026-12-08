@@ -221,11 +221,9 @@
             id="contact-form"
             name="project-inquiry"
             method="POST"
-            action="./thank-you.html"
-            data-netlify="true"
-            netlify-honeypot="bot-field"
+            action="mailto:rh6875788@gmail.com"
+            enctype="text/plain"
           >
-            <input type="hidden" name="form-name" value="project-inquiry" />
             <p class="honeypot" hidden>
               <label>Leave this field empty <input name="bot-field" /></label>
             </p>
@@ -307,8 +305,7 @@
               </svg>
             </button>
             <p class="form-note">
-              This form is hosted by Netlify Forms. Your inquiry will be sent
-              securely to the site owner.
+              This opens a prepared inquiry in your email app. Review and send it there. If you prefer, use the direct WhatsApp or email links on this page.
             </p>
           </form>
         </div>
@@ -375,5 +372,19 @@
       </div>
     </footer>
     <div class="toast" role="status" aria-live="polite" id="toast"></div>
-  </body>
+  <script>
+(function () {
+  const form = document.getElementById('contact-form');
+  if (!form) return;
+  form.addEventListener('submit', function (event) {
+    event.preventDefault();
+    const data = new FormData(form);
+    if (data.get('bot-field')) return;
+    const fields = [['Name','name'],['Email','email'],['Project type','project-type'],['Budget','budget'],['Timeline','timeline'],['Project details','message']];
+    const body = fields.map(function (field) { return field[0] + ': ' + String(data.get(field[1]) || '').trim(); }).join('\r\n\r\n');
+    window.location.href = 'mailto:rh6875788@gmail.com?subject=' + encodeURIComponent('Portfolio project inquiry') + '&body=' + encodeURIComponent(body);
+  });
+})();
+</script>
+</body>
 </html>
