@@ -1,4 +1,7 @@
-# Hassan Ali Portfolio
+# Hassan Ali | Web Development
+
+**[Visit the live portfolio](https://hassan-web-development.vercel.app/)** — responsive business websites, full-stack development, Shopify storefronts, e-commerce and website repairs. [Services](https://hassan-web-development.vercel.app/services.html) · [Projects](https://hassan-web-development.vercel.app/projects.html) · [Contact](https://hassan-web-development.vercel.app/contact.html)
+
 
 The ZIP contains the complete editable website. Keep `index.html`, the other HTML pages, `style.css`, the JavaScript files and the `assets` folder together.
 
@@ -37,11 +40,11 @@ The navigation opens as a larger touch-friendly panel, the hero object and techn
 
 ## Publish
 
-Deploy the folder containing `index.html` to your existing Netlify project. A manual deployment uses this folder as the finished website.
+Vercel deploys the `main` branch. The build copies the static site and assets and rewrites SEO URLs for the production `SITE_URL`. The live domain is https://hassan-web-development.vercel.app/.
 
 ## Client inquiries
 
-The contact form uses Netlify Forms (`project-inquiry`) and redirects to `thank-you.html` after a successful submission. Keep the form attributes, hidden `form-name` input, and field names intact when editing. The form is collected after this site is deployed through Netlify; a local preview cannot deliver submissions.
+The contact form prepares a message in the visitor’s email application. Visitors must send it themselves; direct email and WhatsApp links remain available. Automatic server-side inquiry delivery is not configured.
 
 ## Before publishing
 
@@ -53,7 +56,7 @@ The contact form uses Netlify Forms (`project-inquiry`) and redirects to `thank-
 
 
 ## Client-focused content update
-Original navigation, hero art, page structure and animations retained. The four before/after images are illustrative concepts, not actual client work. Starting prices apply to small defined scopes. Free review selects the appropriate Netlify form option. Verify Netlify form detection and notification settings after deploying; no new backend required.
+Original navigation, hero art, page structure and animations retained. The four before/after images are illustrative concepts, not actual client work. Starting prices apply to small defined scopes. Free review selects the appropriate project type on the contact page.
 
 
 ## Additional projects
@@ -65,17 +68,10 @@ Rana Leather Co. and Glowing Beauty by RH are listed on Home and Work, with matc
 Replaced both illustrated covers with WebP presentation mockups based on supplied storefront screenshots. The Shopify demo visitor password is intentionally public in the homepage, Work page and Rana Leather case study; it is not an account/admin credential. Confirm demo access and the public Glowing Beauty URL after deployment. Existing project pricing and mobile comparisons are retained.
 
 
-## SEO release — deployment checklist
+## SEO and deployment checks
 
-The original 11 HTML pages, five project showcases, CSS, JavaScript and media are retained. Ten public pages have distinct titles, descriptions, canonical URLs, social previews and JSON-LD. The inquiry confirmation page is noindex and omitted from the sitemap.
-
-1. Extract this archive into a folder. Upload the contents of that folder (not the ZIP file) to the root of https://github.com/rh6875788-collab/Hassan-Ali-Portfolio on `main`. Replace the previous README, robots.txt and sitemap.xml. Include `assets`, `_headers`, `_redirects`, `netlify.toml` and `.gitignore`.
-2. In the existing Netlify project for `about-hassan-ali.netlify.app`, connect that GitHub repository to continuous deployment (or manually deploy the extracted folder to the existing project). Use branch `main`, repository root, no build command, publish directory `.`. Do not create a second site. For a manual deploy, check that Pretty URLs is disabled so the canonical .html paths match; the Git deployment includes this setting in netlify.toml.
-3. Confirm Netlify Forms detection is enabled and redeploy if necessary. In Forms > Submission notifications, configure the preferred email address. Submit a test inquiry, confirm it appears in Netlify, and confirm the email arrives.
-4. Open https://search.google.com/search-console/ and add a URL-prefix property for `https://about-hassan-ali.netlify.app/`. Download Google's unique HTML verification file and place it beside index.html, then commit and deploy it. Alternatively use Google's exact supplied meta tag on the homepage. Click Verify. Do not invent a verification token.
-5. Submit `sitemap.xml` in Search Console > Sitemaps. Inspect the homepage and key service/project URLs and request indexing where appropriate. Verify live URLs return 200, the canonical is correct, and no production password or noindex blocks the public pages.
-6. Run https://pagespeed.web.dev/ for mobile and desktop performance after deployment. Monitor Search Console impressions, clicks and queries. No ranking or client conversion is guaranteed.
-
-Before public upload, check the CV's public contact details and confirm the existing Shopify demo password is intended for visitors and is not reused for any account. No new login credentials, API keys, Google verification tokens or tracking IDs have been included. Verify the external store URLs and any testimonial claims.
-
-Official references: https://docs.netlify.com/manage/forms/setup/ ; https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap ; https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl .
+- Production: https://hassan-web-development.vercel.app/
+- Sitemap: https://hassan-web-development.vercel.app/sitemap.xml
+- Robots: https://hassan-web-development.vercel.app/robots.txt
+- Preserve the Google Search Console HTML verification file.
+- Check public pages, contact links and mobile performance after changes. Monitor Search Console impressions and indexing. No ranking or conversion is guaranteed.
